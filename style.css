@@ -1,0 +1,96 @@
+
+/* Overrides to make sure the Saisriram images fit correctly */
+html {
+    scroll-behavior: smooth !important;
+}
+
+.hero-thumb, .hero-full-image, .cube-image, .cube-core, .work-image, .metrics-image-01, .metrics-image-02, .metrics-image-03, .metrics-image-04, .metrics-image-05, .metrics-image-06, .metrics-image-07, .metrics-image-08 {
+    object-fit: cover !important;
+}
+
+/* Hide Webflow Badge */
+.w-webflow-badge {
+    display: none !important;
+}
+
+/* Ensure links don't have default ugly blue outlines on click */
+a:focus, button:focus {
+    outline: none !important;
+}
+
+/* ── Hide Webflow / Built By bar ─────────────────────────── */
+.footer-bottom-bar,
+.footer-bottom-wrapper,
+[class*="footer-bottom"],
+.w-webflow-badge {
+    display: none !important;
+}
+
+/* ── Center the hero headline ─────────────────────────────── */
+h2.intro-text {
+    text-align: center !important;
+    width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+/* Remove any indentation from the text node itself */
+h2.intro-text br + *,
+h2.intro-text {
+    white-space: normal !important;
+}
+
+/* ── Dynamic Hover Effects ─────────────────────────────── */
+
+/* Smooth scaling and brightness bump for all images on hover */
+.work-image, .blog-image, .hero-thumb {
+    transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1), filter 0.5s ease !important;
+}
+
+.work-item:hover .work-image,
+.blog-item:hover .blog-image,
+.hero-thumb:hover {
+    transform: scale(1.05) !important;
+    filter: brightness(1.1) !important;
+}
+
+/* Float-up effect on hover for interactive elements */
+.nav-link-block, .button, .footer-link-wrapper, .service-item, .work-item, .blog-item {
+    transition: transform 0.4s ease, background-color 0.4s ease, box-shadow 0.4s ease !important;
+}
+
+.nav-link-block:hover, 
+.button:hover,
+.service-item:hover {
+    transform: translateY(-3px) !important;
+}
+
+.work-item:hover, .blog-item:hover {
+    transform: translateY(-5px) !important;
+}
+
+/* ── Hero Text Subtle Gradient Animation ────────────────── */
+h2.intro-text {
+    background: linear-gradient(270deg, #ffffff, #d1d1d1, #ffffff);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientShift 6s ease infinite;
+    filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.15));
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Smooth fade for standard text links */
+a:not(.w-inline-block):not(.button):not(.nav-link-block) {
+    transition: color 0.3s ease, opacity 0.3s ease !important;
+}
+a:not(.w-inline-block):not(.button):not(.nav-link-block):hover {
+    opacity: 0.7 !important;
+}

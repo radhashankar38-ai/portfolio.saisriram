@@ -1,0 +1,63 @@
+Saisriram S — Developer Portfolio
+Let's Talk
+HOME
+SAISRIRAM
+WORKS
+BLOG
+CONTACT
+[ COIMBATORE ]
+PORTFOLIO
+Open to Internships
+I Don't Just Write Code
+—I Build Solutions for the Future.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;First-year B.E. CSE student at Sri Ramakrishna Institute of Technology, Coimbatore. Passionate about building AI-powered software, web development, and Android OS customization.
+Education
+B.E. Computer Science &amp; Engineering — Sri Ramakrishna Institute of Technology, Coimbatore. Graduation: 2029. Courses: C++, Python, Mathematics.
+Core Skills
+Languages: C, C++, Python, HTML, CSS. Tools: Git, GitHub, Android Studio, Google AI Studio. Competencies: Debugging, Prompt Engineering, Technical Writing.
+Projects
+CropDoc AI — AI-powered agricultural app concept for crop disease diagnosis via photo or voice. Habit Tracker — Python productivity app integrated with Google AI Studio.
+Experience
+Independent Developer &amp; Tech Enthusiast (2025 – Present). Version control via Git/GitHub, Android OS customization, app debugging and troubleshooting.
+Works
+CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI CropDoc AI
+View Work
+Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker Habit Tracker
+Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio Portfolio
+My journey,
+captured in numbers.
+GRADUATION YEAR
+APPS BUILT
+YEARS CODING
+AI-powered agricultural app concept helping farmers diagnose crop diseases via photo or voice commands.
+CropDoc AI
+Concept App — 2025
+Responsive daily productivity app built in Python, integrated with Google AI Studio for personalised insights.
+Habit Tracker App
+Python Project — 2025
+Installed, modified and optimised custom Android ROMs on real hardware to understand system-level architecture.
+Android OS
+Personal Practice — 2025
+CropDoc AI — Concept
+Saisriram S
+AI Project
+Dev Project
+FAQs
+Get to know my background, skills, and what I am looking to build next.
+What programming languages do you know?
+I am proficient in C, C++, and Python for software development, and I use HTML and CSS for front-end web interfaces.
+What developer tools do you use?
+I use Git and GitHub for version control, Android Studio for app development, and Google AI Studio to integrate AI features into my projects.
+What is your Android OS experience?
+I have hands-on experience installing, modifying, and optimising custom Android operating systems on real hardware to understand system-level architecture and improve device performance.
+What roles are you targeting?
+I am actively seeking a Software Engineering Intern, App Developer Intern, or Junior Developer role in IT, software development, app startups, or AI and automation ventures.
+Let's Build Together!
+Get In Touch
+Great code has the power to solve real problems.
+Pages
+Home
+Follow
+© 2026 Saisriram S. All Rights Reserved.
+Webflow
+Built By&nbsp;

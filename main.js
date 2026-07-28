@@ -1,0 +1,1 @@
+// Animations are handled natively by the cloned Webflow code
