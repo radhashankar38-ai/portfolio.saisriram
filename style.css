@@ -94,3 +94,14 @@ a:not(.w-inline-block):not(.button):not(.nav-link-block) {
 a:not(.w-inline-block):not(.button):not(.nav-link-block):hover {
     opacity: 0.7 !important;
 }
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+body::-webkit-scrollbar {
+    display: none !important;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+body {
+    -ms-overflow-style: none !important;  /* IE and Edge */
+    scrollbar-width: none !important;  /* Firefox */
+}
