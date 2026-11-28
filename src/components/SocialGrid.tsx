@@ -6,7 +6,13 @@ export const SocialGrid: React.FC = () => {
     <div className="social-grid-root">
       <div className="social-grid-main">
         {/* 1. Instagram */}
-        <div className="social-grid-card" aria-label="Instagram">
+        <a
+          href="https://www.instagram.com/ram_x_music/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram"
+          className="social-grid-card"
+        >
           <svg
             fillRule="nonzero"
             height="28px"
@@ -31,10 +37,16 @@ export const SocialGrid: React.FC = () => {
               </g>
             </g>
           </svg>
-        </div>
+        </a>
 
         {/* 2. X (Twitter) */}
-        <div className="social-grid-card" aria-label="X">
+        <a
+          href="https://x.com/1ram007"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="X"
+          className="social-grid-card"
+        >
           <svg
             height="24px"
             width="24px"
@@ -44,7 +56,7 @@ export const SocialGrid: React.FC = () => {
           >
             <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
           </svg>
-        </div>
+        </a>
 
         {/* 3. GitHub */}
         <a
@@ -66,7 +78,14 @@ export const SocialGrid: React.FC = () => {
         </a>
 
         {/* 4. Telegram */}
-        <div className="social-grid-card" aria-label="Telegram">
+        <a
+          href="https://t.me/saisriram2007"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Telegram (@saisriram2007 / +919092576055)"
+          title="@saisriram2007 • +919092576055"
+          className="social-grid-card"
+        >
           <svg
             height="28px"
             width="28px"
@@ -88,7 +107,7 @@ export const SocialGrid: React.FC = () => {
               fill="#cfd8dc"
             />
           </svg>
-        </div>
+        </a>
 
         <p className="social-grid-text">FIND ME IN</p>
         <div className="social-grid-back" />

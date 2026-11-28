@@ -403,8 +403,9 @@ export const InfiniteMenu = ({
     const loadItems = (list: InfiniteMenuItem[]) => {
       const request = ++atlas.request;
       const total = Math.max(1, list.length);
+      const maxTex = Math.min(4096, (gl.getParameter(gl.MAX_TEXTURE_SIZE) as number) || 4096);
       atlas.cells = Math.ceil(Math.sqrt(total));
-      atlas.cell = clamp(Math.floor(4096 / atlas.cells), 64, 512);
+      atlas.cell = clamp(Math.floor(maxTex / atlas.cells), 64, 512);
       atlas.canvas.width = atlas.cells * atlas.cell;
       atlas.canvas.height = atlas.cells * atlas.cell;
       const ctx = atlas.canvas.getContext('2d');
@@ -416,7 +417,10 @@ export const InfiniteMenu = ({
       state.started = true;
       list.forEach((item, index) => {
         const image = new Image();
-        image.crossOrigin = 'anonymous';
+        const src = item?.image ?? '';
+        if (/^https?:\/\//i.test(src)) {
+          image.crossOrigin = 'anonymous';
+        }
         image.decoding = 'async';
         const done = () => {
           pending -= 1;
@@ -443,7 +447,7 @@ export const InfiniteMenu = ({
           if (!alive || request !== atlas.request) return;
           done();
         };
-        image.src = item?.image ?? '';
+        image.src = src;
       });
     };
 
