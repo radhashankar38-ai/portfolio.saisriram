@@ -1,0 +1,196 @@
+.scroll-expand-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+/* Stage: positions frame + outside title together */
+.scroll-expand-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scroll-expand-outer {
+  will-change: width, height, border-radius;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 32px 80px rgba(0, 0, 0, 0.6);
+  background: #080C14;
+  flex-shrink: 0;
+}
+
+.scroll-expand-inner {
+  -ms-overflow-style: none;
+}
+
+.scroll-expand-inner::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-expand-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  transition: background 0.05s linear;
+}
+
+/* Content inside the frame (children only) */
+.scroll-expand-content {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  pointer-events: none;
+}
+
+.scroll-expand-children {
+  color: rgba(255, 255, 255, 0.85);
+  text-align: center;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 60ch;
+  padding: 0 1.5rem;
+}
+
+/* Title OUTSIDE the frame — large bold text centered and bleeding beyond card edges */
+.scroll-expand-title-outer {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: max-content;
+  font-family: 'Google Sans', 'Product Sans', sans-serif;
+  font-size: clamp(3.5rem, 10vw, 9rem);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+  line-height: 1;
+  white-space: nowrap;
+  pointer-events: none;
+  will-change: opacity;
+  z-index: 10;
+  text-shadow: 0 2px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Mid-sequence centered overlay text (e.g. "I'M") */
+.scroll-expand-scrub-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: max-content;
+  font-family: 'Google Sans', 'Product Sans', sans-serif;
+  font-size: clamp(3.5rem, 10vw, 9rem);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  line-height: 1;
+  white-space: nowrap;
+  pointer-events: none;
+  will-change: opacity;
+  z-index: 10;
+  text-shadow: 0 4px 48px rgba(0, 0, 0, 0.65);
+}
+
+/* End-sequence centered reveal text (e.g. "SAISRIRAM") */
+.scroll-expand-end-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: max-content;
+  font-family: 'Google Sans', 'Product Sans', sans-serif;
+  font-size: clamp(3.25rem, 9.5vw, 8.5rem);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: #ffffff;
+  line-height: 1;
+  white-space: nowrap;
+  pointer-events: none;
+  will-change: opacity;
+  z-index: 10;
+  text-shadow: 0 4px 48px rgba(0, 0, 0, 0.75);
+}
+
+/* Hint below the card */
+.scroll-expand-hint-outer {
+  position: absolute;
+  bottom: -2.5em;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: 'Google Sans', 'Product Sans', sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+  will-change: opacity;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.scroll-expand-hint-outer::before {
+  content: '';
+  display: inline-block;
+  width: 20px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.scroll-expand-hint-outer::after {
+  content: '';
+  display: inline-block;
+  width: 20px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+/* Legacy inner title/hint (kept for non-window-scroll mode) */
+.scroll-expand-title {
+  font-family: 'Google Sans', 'Product Sans', sans-serif;
+  font-size: clamp(2rem, 6vw, 5rem);
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: #ffffff;
+  text-align: center;
+  will-change: opacity;
+  text-shadow: 0 2px 32px rgba(0, 0, 0, 0.8);
+}
+
+.scroll-expand-hint {
+  font-family: 'Google Sans', 'Product Sans', sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+  will-change: opacity;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.scroll-expand-hint::before {
+  content: '';
+  display: inline-block;
+  width: 16px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.scroll-expand-hint::after {
+  content: '';
+  display: inline-block;
+  width: 16px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.4);
+}

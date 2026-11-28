@@ -1,0 +1,163 @@
+.social-grid-root {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 9.2em;
+  height: 9.2em;
+}
+
+.social-grid-back {
+  position: absolute;
+  border-radius: 10px;
+  transform: rotate(90deg);
+  width: 7.4em;
+  height: 7.4em;
+  background: #050507;
+  z-index: -2;
+  box-shadow: inset 0px 0px 40px 2px rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: opacity 0.4s ease-in-out;
+}
+
+.social-grid-main {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  width: 8.8em;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.social-grid-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background: rgba(9, 9, 12, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: 0.4s ease-in-out, 0.2s background-color ease-in-out;
+}
+
+/* 2x2 outer corner rounding */
+.social-grid-card:nth-child(1) {
+  border-top-left-radius: 10px;
+}
+
+.social-grid-card:nth-child(2) {
+  border-top-right-radius: 10px;
+}
+
+.social-grid-card:nth-child(3) {
+  border-bottom-left-radius: 10px;
+}
+
+.social-grid-card:nth-child(4) {
+  border-bottom-right-radius: 10px;
+}
+
+/* Icon base states */
+.social-grid-card .instagram {
+  opacity: 0;
+  transition: 0.2s ease-in-out;
+  fill: #cc39a4;
+}
+
+.social-grid-card .twitter {
+  opacity: 0;
+  transition: 0.2s ease-in-out;
+  fill: #ffffff;
+}
+
+.social-grid-card .github {
+  opacity: 0;
+  transition: 0.2s ease-in-out;
+  fill: #ffffff;
+}
+
+.social-grid-card .telegram {
+  opacity: 0;
+  transition: 0.2s ease-in-out;
+  fill: #29b6f6;
+}
+
+/* Hover expansion */
+.social-grid-main:hover {
+  cursor: pointer;
+}
+
+.social-grid-main:hover .social-grid-back {
+  opacity: 0;
+}
+
+.social-grid-main:hover .social-grid-card {
+  margin: 0.2em;
+  border-radius: 10px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(12, 12, 16, 0.9);
+}
+
+.social-grid-main:hover .social-grid-text {
+  opacity: 0;
+  z-index: -3;
+}
+
+.social-grid-main:hover .instagram,
+.social-grid-main:hover .twitter,
+.social-grid-main:hover .github,
+.social-grid-main:hover .telegram {
+  opacity: 1;
+}
+
+/* Per-tile hover accents */
+.social-grid-card:nth-child(1):hover {
+  background-color: #cc39a4;
+}
+.social-grid-card:nth-child(1):hover .instagram {
+  fill: white;
+}
+
+.social-grid-card:nth-child(2):hover {
+  background-color: #000000;
+}
+.social-grid-card:nth-child(2):hover .twitter {
+  fill: white;
+}
+
+.social-grid-card:nth-child(3):hover {
+  background-color: black;
+}
+.social-grid-card:nth-child(3):hover .github {
+  fill: white;
+}
+
+.social-grid-card:nth-child(4):hover {
+  background-color: #29b6f6;
+}
+.social-grid-card:nth-child(4):hover .telegram > path:nth-of-type(1) {
+  fill: white;
+}
+.social-grid-card:nth-child(4):hover .telegram > path:nth-of-type(2),
+.social-grid-card:nth-child(4):hover .telegram > path:nth-of-type(3) {
+  fill: #29b6f6;
+}
+
+.social-grid-text {
+  position: absolute;
+  font-size: 0.62em;
+  line-height: 1;
+  white-space: nowrap;
+  transition: 0.4s ease-in-out;
+  color: #ffffff;
+  text-align: center;
+  font-weight: bold;
+  letter-spacing: 0.16em;
+  z-index: 3;
+  pointer-events: none;
+}

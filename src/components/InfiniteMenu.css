@@ -1,0 +1,175 @@
+.infinite-menu {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  outline: none;
+  container-type: inline-size;
+  color: var(--infinite-menu-text);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.infinite-menu:focus-visible {
+  box-shadow: inset 0 0 0 1px rgba(0, 240, 255, 0.45);
+}
+
+.infinite-menu__canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  touch-action: none;
+}
+
+.infinite-menu__canvas:active {
+  cursor: grabbing;
+}
+
+.infinite-menu__info,
+.infinite-menu__custom {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.infinite-menu__title,
+.infinite-menu__description,
+.infinite-menu__action {
+  transition:
+    opacity 0.45s ease,
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.infinite-menu__title {
+  position: absolute;
+  top: 50%;
+  right: calc(50% + var(--infinite-menu-tile, 160px) + 40px);
+  max-width: calc(50% - var(--infinite-menu-tile, 160px) - 60px);
+  margin: 0;
+  font-family: 'Geist Sans', var(--font-display, -apple-system, sans-serif);
+  font-size: clamp(1.15rem, 2.2cqw, 1.85rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  text-align: right;
+  text-shadow: var(--infinite-menu-shadow);
+  transform: translateY(-50%);
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.infinite-menu__description {
+  position: absolute;
+  top: 50%;
+  left: calc(50% + var(--infinite-menu-tile, 160px) + 40px);
+  max-width: calc(50% - var(--infinite-menu-tile, 160px) - 60px);
+  margin: 0;
+  font-family: 'Geist Sans', var(--font-display, -apple-system, sans-serif);
+  font-size: clamp(0.85rem, 1.2cqw, 0.95rem);
+  line-height: 1.6;
+  text-shadow: var(--infinite-menu-shadow);
+  color: #cbd5e1;
+  opacity: 0.9;
+  transform: translateY(-50%);
+  white-space: pre-line;
+  overflow-wrap: break-word;
+}
+
+.infinite-menu__action {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  background: var(--infinite-menu-accent);
+  color: var(--infinite-menu-on-accent);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5), 0 0 15px rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+  pointer-events: auto;
+  transform: translateX(-50%);
+}
+
+.infinite-menu__action:hover {
+  transform: translateX(-50%) scale(1.06);
+}
+
+.infinite-menu__action:focus-visible {
+  outline: 2px solid var(--infinite-menu-accent);
+  outline-offset: 3px;
+}
+
+.infinite-menu__info[data-moving='true'] .infinite-menu__title {
+  opacity: 0;
+  transform: translate(16px, -50%);
+  transition-duration: 0.18s;
+}
+
+.infinite-menu__info[data-moving='true'] .infinite-menu__description {
+  opacity: 0;
+  transform: translate(-16px, -50%);
+  transition-duration: 0.18s;
+}
+
+.infinite-menu__info[data-moving='true'] .infinite-menu__action {
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 16px) scale(0.6);
+  transition-duration: 0.18s;
+}
+
+.infinite-menu__info[data-layout='stacked'] .infinite-menu__title {
+  top: auto;
+  right: 88px;
+  bottom: 56px;
+  left: 20px;
+  max-width: none;
+  font-family: 'Geist Sans', var(--font-display, -apple-system, sans-serif);
+  font-size: clamp(1.15rem, 5cqw, 1.6rem);
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: left;
+  transform: none;
+}
+
+.infinite-menu__info[data-layout='stacked'] .infinite-menu__description {
+  top: auto;
+  right: 88px;
+  bottom: 24px;
+  left: 20px;
+  max-width: 48ch;
+  font-family: 'Geist Sans', var(--font-display, -apple-system, sans-serif);
+  font-size: clamp(0.8rem, 3cqw, 0.95rem);
+  color: #cbd5e1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transform: none;
+}
+
+.infinite-menu__info[data-layout='stacked'] .infinite-menu__action {
+  right: 20px;
+  bottom: 24px;
+  left: auto;
+  transform: none;
+}
+
+.infinite-menu__info[data-layout='stacked'] .infinite-menu__action:hover {
+  transform: scale(1.06);
+}
+
+.infinite-menu__info[data-layout='stacked'][data-moving='true'] .infinite-menu__title,
+.infinite-menu__info[data-layout='stacked'][data-moving='true'] .infinite-menu__description {
+  transform: translateY(12px);
+}
+
+.infinite-menu__info[data-layout='stacked'][data-moving='true'] .infinite-menu__action {
+  transform: translateY(12px) scale(0.6);
+}
